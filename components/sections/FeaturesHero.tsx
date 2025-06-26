@@ -11,36 +11,36 @@ export function FeaturesHero() {
   }, [])
 
   return (
-    <section className="relative bg-gradient-to-br from-blue-600 via-purple-600 to-indigo-600 py-24 overflow-hidden">
+    <section className="relative bg-blue-50 py-24 overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0">
-        <div className="absolute top-10 left-10 w-64 h-64 bg-white/10 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-10 right-10 w-48 h-48 bg-white/10 rounded-full blur-2xl animate-bounce-gentle"></div>
+        <div className="absolute top-10 left-10 w-64 h-64 bg-indigo-100 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-10 right-10 w-48 h-48 bg-blue-100 rounded-full blur-2xl animate-bounce-gentle"></div>
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left Content */}
           <div
-            className={`text-white space-y-8 transform transition-all duration-1000 ${
+            className={`space-y-8 transform transition-all duration-1000 ${
               isVisible ? "translate-x-0 opacity-100" : "-translate-x-10 opacity-0"
             }`}
           >
             <div className="space-y-6">
-              <div className="inline-flex items-center space-x-2 bg-white/10 px-4 py-2 rounded-full text-sm font-semibold backdrop-blur-sm">
+              <div className="inline-flex items-center space-x-2 bg-blue-100 px-4 py-2 rounded-full text-sm font-semibold text-blue-800">
                 <Sparkles className="w-4 h-4" />
                 <span>Our Features</span>
               </div>
 
-              <h1 className="text-5xl lg:text-6xl font-bold leading-tight">
+              <h1 className="text-5xl lg:text-6xl font-bold leading-tight text-gray-900">
                 Comprehensive
-                <span className="bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-yellow-400 to-orange-500 bg-clip-text text-transparent">
                   {" "}
                   Training Programs
                 </span>
               </h1>
 
-              <p className="text-xl text-blue-100 leading-relaxed">
+              <p className="text-xl text-gray-600 leading-relaxed">
                 Discover comprehensive training programs designed to transform your career with industry-focused skills
                 and guaranteed placement support.
               </p>
@@ -58,12 +58,12 @@ export function FeaturesHero() {
                 return (
                   <div
                     key={index}
-                    className="bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20 hover:scale-105 transition-transform"
+                    className="bg-gray-100 rounded-xl p-4 border border-gray-200 hover:scale-105 transition-transform shadow-sm"
                   >
                     <div className={`inline-flex p-2 rounded-lg bg-gradient-to-br ${item.color} text-white mb-2`}>
                       <IconComponent className="w-5 h-5" />
                     </div>
-                    <div className="font-semibold">{item.label}</div>
+                    <div className="font-semibold text-gray-800">{item.label}</div>
                   </div>
                 )
               })}
@@ -76,8 +76,8 @@ export function FeaturesHero() {
               isVisible ? "translate-x-0 opacity-100" : "translate-x-10 opacity-0"
             }`}
           >
-            <div className="bg-white/10 backdrop-blur-xl rounded-3xl p-8 border border-white/20">
-              <h3 className="text-2xl font-bold text-white mb-8 text-center">Training Excellence</h3>
+            <div className="bg-gray-50 rounded-3xl p-8 border border-gray-200 shadow-md">
+              <h3 className="text-2xl font-bold text-gray-800 mb-8 text-center">Training Excellence</h3>
 
               <div className="grid grid-cols-2 gap-6 mb-8">
                 {[
@@ -88,7 +88,7 @@ export function FeaturesHero() {
                 ].map((stat, index) => (
                   <div
                     key={index}
-                    className={`bg-gradient-to-br ${stat.color} rounded-xl p-4 text-white text-center hover:scale-105 transition-transform`}
+                    className={`bg-gradient-to-br ${stat.color} rounded-xl p-4 text-white text-center hover:scale-105 transition-transform shadow-lg`}
                   >
                     <div className="text-2xl font-bold">{stat.value}</div>
                     <div className="text-sm opacity-90">{stat.label}</div>
@@ -97,8 +97,8 @@ export function FeaturesHero() {
               </div>
 
               <div className="text-center">
-                <div className="text-white/80 text-sm mb-2">Trusted by</div>
-                <div className="text-2xl font-bold text-white">500,000+ Students</div>
+                <div className="text-gray-500 text-sm mb-2">Trusted by</div>
+                <div className="text-2xl font-bold text-gray-800">500,000+ Students</div>
               </div>
             </div>
           </div>

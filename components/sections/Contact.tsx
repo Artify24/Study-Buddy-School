@@ -115,7 +115,7 @@ export function Contact() {
             </div>
 
             {/* Why Contact Us */}
-            <div className="bg-gradient-to-br from-purple-600 to-blue-600 rounded-2xl p-6 text-white">
+            <div className="bg-blue-50 rounded-2xl p-6 text-gray-800">
               <h4 className="text-xl font-bold mb-4">Why Contact Us?</h4>
               <div className="space-y-3">
                 {[
@@ -126,7 +126,7 @@ export function Contact() {
                 ].map((reason, index) => (
                   <div key={index} className="flex items-center space-x-3">
                     <CheckCircle className="w-4 h-4 text-green-400 flex-shrink-0" />
-                    <span className="text-purple-100 text-sm">{reason}</span>
+                    <span className="text-blue-500 text-sm">{reason}</span>
                   </div>
                 ))}
               </div>

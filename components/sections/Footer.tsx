@@ -35,35 +35,21 @@ export function Footer() {
             </p>
             <div className="flex space-x-4">
               <a
-                href="#"
+                href="https://www.facebook.com/rkdemytechskills?locale=en_GB"
                 className="text-gray-400 hover:text-white transition-colors p-2 bg-gray-800 rounded-lg hover:bg-purple-600"
                 aria-label="Facebook"
               >
                 <Facebook className="w-5 h-5" />
               </a>
               <a
-                href="#"
-                className="text-gray-400 hover:text-white transition-colors p-2 bg-gray-800 rounded-lg hover:bg-purple-600"
-                aria-label="Twitter"
-              >
-                <Twitter className="w-5 h-5" />
-              </a>
-              <a
-                href="#"
-                className="text-gray-400 hover:text-white transition-colors p-2 bg-gray-800 rounded-lg hover:bg-purple-600"
-                aria-label="LinkedIn"
-              >
-                <Linkedin className="w-5 h-5" />
-              </a>
-              <a
-                href="#"
+                href="https://www.instagram.com/rkdemytechskills?utm_source=ig_web_button_share_sheet&igsh=cmZ4NzdtMXZubTg5"
                 className="text-gray-400 hover:text-white transition-colors p-2 bg-gray-800 rounded-lg hover:bg-purple-600"
                 aria-label="Instagram"
               >
                 <Instagram className="w-5 h-5" />
               </a>
               <a
-                href="#"
+                href="https://www.youtube.com/@RKDEMYTechSkills"
                 className="text-gray-400 hover:text-white transition-colors p-2 bg-gray-800 rounded-lg hover:bg-purple-600"
                 aria-label="YouTube"
               >
@@ -200,26 +186,6 @@ export function Footer() {
           <p className="text-gray-400 text-sm">
             © 2024 RKdemy TechSkills. All rights reserved.
           </p>
-          <div className="flex space-x-6 mt-4 md:mt-0">
-            <a
-              href="#"
-              className="text-gray-400 hover:text-white text-sm transition-colors"
-            >
-              Privacy Policy
-            </a>
-            <a
-              href="#"
-              className="text-gray-400 hover:text-white text-sm transition-colors"
-            >
-              Terms of Service
-            </a>
-            <a
-              href="#"
-              className="text-gray-400 hover:text-white text-sm transition-colors"
-            >
-              Cookie Policy
-            </a>
-          </div>
         </div>
       </div>
     </footer>
