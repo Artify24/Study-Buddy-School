@@ -1,13 +1,36 @@
+"use client"
+
+import { useState, useEffect } from "react"
+import { useRouter } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { ArrowRight, Phone } from "lucide-react"
 
 export function CTASection() {
+  const [isMobile, setIsMobile] = useState(false)
+  const router = useRouter()
+
+  useEffect(() => {
+    const ua = navigator.userAgent
+    const mobile = /Android|iPhone|iPad|iPod/i.test(ua)
+    setIsMobile(mobile)
+  }, [])
+
+  const handleCallClick = () => {
+    if (isMobile) {
+      window.location.href = "tel:+919136062694"
+    } else {
+      router.push("/contact")
+    }
+  }
+
   return (
     <section className="py-20 bg-gradient-to-r from-purple-600 to-blue-600">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div className="space-y-8">
           <div className="space-y-4">
-            <h2 className="text-4xl lg:text-5xl font-bold text-white leading-tight">Ready to Transform Your Career?</h2>
+            <h2 className="text-4xl lg:text-5xl font-bold text-white leading-tight">
+              Ready to Transform Your Career?
+            </h2>
 
             <p className="text-xl text-purple-100 max-w-3xl mx-auto leading-relaxed">
               Join thousands of successful graduates who landed their dream jobs. Start your journey today with 100%
@@ -30,6 +53,7 @@ export function CTASection() {
 
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
             <Button
+              onClick={handleCallClick}
               size="lg"
               className="bg-white text-purple-600 hover:bg-gray-100 px-10 py-6 text-lg rounded-xl font-semibold"
             >
@@ -41,7 +65,7 @@ export function CTASection() {
             <Button
               variant="outline"
               size="lg"
-              className="border-2 border-white text-white hover:bg-white hover:text-purple-600 px-10 py-6 text-lg rounded-xl font-semibold"
+              className="border-2 border-white text-purple-600 hover:bg-white hover:text-purple-600 px-10 py-6 text-lg rounded-xl font-semibold"
             >
               Free Consultation
             </Button>

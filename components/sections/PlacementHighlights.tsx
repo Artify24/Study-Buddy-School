@@ -118,25 +118,7 @@ export function PlacementHighlights() {
           </div>
         </div>
 
-        {/* CTA Section */}
-        <div className="text-center bg-gradient-to-r from-green-600 to-blue-600 rounded-3xl p-12 text-white">
-          <h3 className="text-4xl font-bold mb-4">Ready to Start Your Career Journey?</h3>
-          <p className="text-xl text-green-100 mb-8 max-w-2xl mx-auto">
-            Join thousands of successful graduates who landed their dream jobs with our placement assistance
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button className="bg-white text-green-600 hover:bg-gray-100 px-8 py-4 text-lg rounded-xl font-semibold">
-              Get Placement Support
-              <ArrowRight className="ml-2 w-5 h-5" />
-            </Button>
-            <Button
-              variant="outline"
-              className="border-2 border-white text-white hover:bg-white hover:text-green-600 px-8 py-4 text-lg rounded-xl font-semibold"
-            >
-              View Success Stories
-            </Button>
-          </div>
-        </div>
+        
       </div>
     </section>
   )

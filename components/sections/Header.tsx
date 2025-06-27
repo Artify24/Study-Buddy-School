@@ -14,6 +14,7 @@ export function Header() {
   const navItems = [
     { href: "/", label: "Home" },
     { href: "/about", label: "About" },
+    { href: "/courses", label: "Courses" },
     { href: "/features", label: "Features" },
     { href: "/contact", label: "Contact" },
   ];
@@ -92,7 +93,7 @@ export function Header() {
                 ))}
                 <div className="px-4 pt-4">
                   <Button className="w-full bg-purple-600 hover:bg-purple-700 text-white py-3 rounded-xl">
-                    <Link href={"/contact"}>Get Started</Link>
+                    <Link href={"/courses"}>Get Started</Link>
                   </Button>
                 </div>
               </nav>

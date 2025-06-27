@@ -131,7 +131,7 @@ export function Hero() {
                 <span className="group-hover:scale-110 transition-transform duration-300">Start Learning Today</span>
               </a>
               <a
-                href="/features"
+                href="/courses"
                 className="inline-flex items-center justify-center px-8 py-4 text-lg font-semibold text-indigo-600 border-2 border-indigo-600 rounded-xl hover:bg-indigo-600 hover:text-white transition-all duration-300 group"
               >
                 <span className="group-hover:scale-110 transition-transform duration-300">Explore Courses</span>
